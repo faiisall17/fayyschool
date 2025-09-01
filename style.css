@@ -1,0 +1,41 @@
+/* Banner Section */
+.banner {
+    background: url(https://lh3.googleusercontent.com/pw/AP1GczPjurmAjDy__1FlopjGJPJyxcGnAefnTA46ULeDXUXYZ9WzI-FA2g5mfSk-QIXRvIp3Yqhz3EB9WBeZ5E3eDUJpYxOT3eisuc_hlF7_sFs1OgCp4HNyWr_0-HTZXdWKRI2rdgyVyvRPwQxtgk7T7QO6=w1439-h953-s-no-gm?authuser=0) 
+        no-repeat center center;
+    background-size: cover;
+    padding-top: 20%;
+    padding-bottom: 40px;
+    color: #fff;
+}
+
+/* Icon Style */
+.icon {
+    height: 40px;
+    width: 40px;
+}
+
+/* Logo Style */
+.logo {
+    width: 8rem;
+    height: 80px;
+    object-fit: contain; /* Gunakan 'cover' jika ingin gambar memenuhi seluruh area */
+}
+
+/* Footer Section */
+.footer {
+    background-color: #0e121c;
+    height: 250px;
+}
+
+/* Text Style - Putih */
+.text-putih {
+    color: #fff;
+    font-size: large;
+}
+
+/* Card Style */
+.card {
+    border: none;
+    width: 80px;   /* Ukuran gambar dalam kartu, sesuaikan sesuai kebutuhan */
+    height: auto;
+}
